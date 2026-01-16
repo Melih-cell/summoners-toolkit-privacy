@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "game_patch": "25.S1.2",
+  "entries": [
+    {
+      "champion_id": "Ambessa",
+      "champion_name": "Ambessa",
+      "role": "TOP",
+      "tier": "S+",
+      "win_rate": 52.5,
+      "pick_rate": 12.3,
+      "ban_rate": 25.1,
+      "trend": "RISING"
+    },
+    {
+      "champion_id": "Aurora",
+      "champion_name": "Aurora",
+      "role": "MID",
+      "tier": "S+",
+      "win_rate": 53.1,
+      "pick_rate": 8.7,
+      "ban_rate": 18.2,
+      "trend": "RISING"
+    },
+    {
+      "champion_id": "Yone",
+      "champion_name": "Yone",
+      "role": "MID",
+      "tier": "S",
+      "win_rate": 51.2,
+      "pick_rate": 14.5,
+      "ban_rate": 12.3,
+      "trend": "STABLE"
+    },
+    {
+      "champion_id": "Jinx",
+      "champion_name": "Jinx",
+      "role": "ADC",
+      "tier": "S",
+      "win_rate": 52.1,
+      "pick_rate": 18.2,
+      "ban_rate": 8.5,
+      "trend": "STABLE"
+    },
+    {
+      "champion_id": "Thresh",
+      "champion_name": "Thresh",
+      "role": "SUPPORT",
+      "tier": "S",
+      "win_rate": 51.5,
+      "pick_rate": 11.2,
+      "ban_rate": 5.2,
+      "trend": "STABLE"
+    },
+    {
+      "champion_id": "LeeSin",
+      "champion_name": "Lee Sin",
+      "role": "JUNGLE",
+      "tier": "S",
+      "win_rate": 50.8,
+      "pick_rate": 15.3,
+      "ban_rate": 10.1,
+      "trend": "STABLE"
+    },
+    {
+      "champion_id": "Yasuo",
+      "champion_name": "Yasuo",
+      "role": "MID",
+      "tier": "A",
+      "win_rate": 50.5,
+      "pick_rate": 13.2,
+      "ban_rate": 15.6,
+      "trend": "FALLING"
+    },
+    {
+      "champion_id": "Garen",
+      "champion_name": "Garen",
+      "role": "TOP",
+      "tier": "B",
+      "win_rate": 51.2,
+      "pick_rate": 6.5,
+      "ban_rate": 2.1,
+      "trend": "STABLE"
+    }
+  ]
+}

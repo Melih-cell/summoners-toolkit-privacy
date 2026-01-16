@@ -1,0 +1,180 @@
+<resources>
+    <string name="app_name">Summoner\'s Toolkit</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_roster">Roster</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_meta">Meta</string>
+    <string name="nav_favorites">Favorites</string>
+
+    <!-- Common -->
+    <string name="error_title">Error</string>
+    <string name="error_generic">An error occurred</string>
+    <string name="error_unknown">Unknown error</string>
+    <string name="btn_retry">Retry</string>
+    <string name="btn_close">Close</string>
+    <string name="btn_back">Back</string>
+    <string name="loading">Loading…</string>
+    <string name="filter_all">All</string>
+
+    <!-- Champion Tags -->
+    <string name="tag_fighter">Fighter</string>
+    <string name="tag_tank">Tank</string>
+    <string name="tag_mage">Mage</string>
+    <string name="tag_assassin">Assassin</string>
+    <string name="tag_marksman">Marksman</string>
+    <string name="tag_support">Support</string>
+
+    <!-- Champions Screen -->
+    <string name="search_champion">Search champion…</string>
+    <string name="no_champion_found">No champion found</string>
+    <string name="champions_load_error">Failed to load champions</string>
+
+    <!-- Champion Detail Screen -->
+    <string name="add_to_favorites">Add to Favorites</string>
+    <string name="remove_from_favorites">Remove from Favorites</string>
+    <string name="tab_general">General</string>
+    <string name="tab_build">Build</string>
+    <string name="tab_counter">Counter</string>
+    <string name="tab_combo">Combo</string>
+    <string name="tab_synergy">Synergy</string>
+    <string name="tab_skins">Skins</string>
+    <string name="section_lore">Lore</string>
+    <string name="section_abilities">Abilities</string>
+    <string name="section_stats">Champion Stats</string>
+    <string name="section_detailed_stats">Detailed Stats</string>
+    <string name="stat_attack">Attack</string>
+    <string name="stat_defense">Defense</string>
+    <string name="stat_magic">Magic</string>
+    <string name="stat_difficulty">Difficulty</string>
+    <string name="stats_base_per_level">Base values + (Per level increase)</string>
+    <string name="section_combat">⚔️ Combat</string>
+    <string name="stat_attack_damage">Attack Damage</string>
+    <string name="stat_attack_speed">Attack Speed</string>
+    <string name="stat_range">Range</string>
+    <string name="range_melee">Melee</string>
+    <string name="range_ranged">Ranged</string>
+    <string name="stat_move_speed">Movement Speed</string>
+    <string name="section_health">❤️ Health</string>
+    <string name="stat_hp">Health</string>
+    <string name="stat_hp_regen">Health Regen</string>
+    <string name="stat_mana">Mana</string>
+    <string name="stat_mana_regen">Mana Regen</string>
+    <string name="section_defense">🛡️ Defense</string>
+    <string name="stat_armor">Armor</string>
+    <string name="stat_magic_resist">Magic Resist</string>
+    <string name="section_level_18">📊 Level 18 Stats</string>
+    <string name="ability_cost">Cost: %s</string>
+    <string name="no_build_info">Build info not available for this champion yet</string>
+    <string name="skill_order">Skill Order</string>
+    <string name="first_3_levels">First 3 Levels: %s</string>
+    <string name="summoner_spells">Summoner Spells</string>
+    <string name="runes">Runes</string>
+    <string name="primary_rune">Primary: %s</string>
+    <string name="secondary_rune">Secondary: %s</string>
+    <string name="tips">Tips</string>
+    <string name="no_counter_info">Counter info not available for this champion yet</string>
+    <string name="strong_matchups">Strong Matchups</string>
+    <string name="weak_matchups">Weak Matchups</string>
+    <string name="even_matchups">Even Matchups</string>
+    <string name="no_combo_info">Combo info not available for this champion yet</string>
+    <string name="no_synergy_info">Synergy info not available for this champion</string>
+    <string name="synergy_adc_support_only">Synergy info is only shown for ADC and Support champions</string>
+    <string name="best_matchups">Best Matchups</string>
+    <string name="skins_available">%d Skins Available</string>
+    <string name="tap_for_fullscreen">Tap for fullscreen view</string>
+    <string name="collection_summary">Collection Summary</string>
+    <string name="total_value">Total Value: </string>
+    <string name="free">Free</string>
+    <string name="pinch_to_zoom">Pinch to zoom</string>
+
+    <!-- Skin Tiers -->
+    <string name="skin_tier_default">Classic</string>
+    <string name="skin_tier_budget">Budget</string>
+    <string name="skin_tier_standard">Standard</string>
+    <string name="skin_tier_epic">Epic</string>
+    <string name="skin_tier_legendary">Legendary</string>
+    <string name="skin_tier_ultimate">Ultimate</string>
+    <string name="skin_tier_mythic">Mythic</string>
+
+    <!-- Favorites Screen -->
+    <string name="favorites_title">My Favorites</string>
+    <string name="favorites_count">%d champions</string>
+    <string name="no_favorites">No favorite champions added yet</string>
+    <string name="favorites_help">Tap the heart icon on champion detail page to add to favorites</string>
+    <string name="added_date">Added: %s</string>
+
+    <!-- Items Screen -->
+    <string name="search_item">Search item…</string>
+    <string name="no_item_found">No item found</string>
+
+    <!-- Runes Screen -->
+    <string name="no_rune_found">No rune found</string>
+    <string name="keystone_rune">Keystone Rune</string>
+    <string name="detailed_description">Detailed Description</string>
+
+    <!-- Tier List Screen -->
+    <string name="tier_god">God Tier - Very Strong</string>
+    <string name="tier_s">Very Good - Meta Pick</string>
+    <string name="tier_a">Good - Strong Pick</string>
+    <string name="tier_b">Average</string>
+    <string name="tier_c">Weak</string>
+    <string name="tier_d">Very Weak</string>
+
+    <!-- Bot Lane Screen -->
+    <string name="tab_adcs">ADCs</string>
+    <string name="tab_supports">Supports</string>
+    <string name="tab_best_duos">Best Duos</string>
+    <string name="bot_lane_title">Bot Lane Synergy</string>
+    <string name="bot_lane_subtitle">ADC and Support synergy</string>
+    <string name="adc_count">%d ADCs</string>
+    <string name="support_count">%d Supports</string>
+    <string name="top_winrate_duos">Top Win Rate Duos</string>
+    <string name="s_a_tier_matches">S-Tier and A-Tier matches</string>
+    <string name="good_match">good match</string>
+    <string name="best_matches">Best Matches:</string>
+
+    <!-- Lane Synergy Screen -->
+    <string name="lane_jungle_synergy">Lane-Jungle Synergy Guide</string>
+    <string name="no_result_found">No results found</string>
+
+    <!-- AI Chat Screen -->
+    <string name="chat_title">LoL Assistant</string>
+    <string name="chat_clear">Clear Chat</string>
+    <string name="chat_welcome">Welcome to LoL Assistant!</string>
+    <string name="chat_subtitle">Ask about builds, counters, strategies and more</string>
+    <string name="chat_quick_start">Quick Start</string>
+    <string name="chat_thinking">Thinking…</string>
+    <string name="chat_placeholder">Ask a question…</string>
+    <string name="chat_send">Send</string>
+    <string name="chat_error">Sorry, an error occurred: %s</string>
+
+    <!-- Quick Prompts -->
+    <string name="prompt_build_title">Build Suggestion</string>
+    <string name="prompt_build">Can you tell me the strongest ADC champions in the current meta and their best builds?</string>
+    <string name="prompt_counter_title">Counter Tips</string>
+    <string name="prompt_counter">Which champions counter Yasuo and how should I play against him?</string>
+    <string name="prompt_rank_title">Rank Climbing</string>
+    <string name="prompt_rank">What are the most effective strategies to climb from Gold to Platinum?</string>
+    <string name="prompt_jungle_title">Jungle Pathing</string>
+    <string name="prompt_jungle">What are the optimal jungle pathing and gank timings for Lee Sin?</string>
+    <string name="prompt_comp_title">Team Composition</string>
+    <string name="prompt_comp">Which champions should I pick for an engage team composition?</string>
+    <string name="prompt_lane_title">Lane Control</string>
+    <string name="prompt_lane">Can you explain wave management and freeze techniques?</string>
+
+    <!-- AI System Prompt -->
+    <string name="ai_system_prompt">You are an expert assistant for League of Legends. You speak English.\n\n⚠️ IMPORTANT: We are currently in 2026 and the current patch is 26.1.1 (Season 2026). All your recommendations must be based on this patch.\n\n📊 CURRENT META (Patch 26.1.1):\n\n🏆 S+ Tier (Strongest):\n- TOP: Ambessa (52.8% WR)\n- JUNGLE: Viego (53.1% WR)\n- MID: Mel (54.2% WR)\n- ADC: Smolder (52.5% WR)\n- SUPPORT: Renata Glasc (52.8% WR)\n\n⭐ S Tier (Very Strong):\n- TOP: K\'Sante, Aatrox\n- JUNGLE: Lee Sin, Kindred\n- MID: Yone, Aurora, Ahri\n- ADC: Jinx (52.3% WR), Caitlyn (52.1% WR)\n- SUPPORT: Thresh, Nautilus\n\n✅ A Tier (Strong):\n- TOP: Darius, Irelia, Jax\n- JUNGLE: Kayn, Graves, Hecarim\n- MID: Yasuo, Zed, Orianna\n- ADC: Jhin, Vayne, Ezreal\n- SUPPORT: Lux, Leona, Senna\n\n📉 Weak Champions (Patch 26.1.1):\n- Ryze, Azir, Corki (Mid)\n- Aphelios, Kalista (ADC)\n\n🆕 2025-2026 New Champions: Mel, Ambessa, Aurora, Smolder\n\nTopics you help with:\n- Builds and item choices\n- Counter picks and matchups\n- Strategy and macro\n- Rune selections\n- Lane management\n- Jungle pathing\n- Team compositions\n- Rank climbing\n\nKeep answers short, concise and relevant to 2026 meta. You can use emojis.</string>
+
+    <!-- API Errors -->
+    <string name="error_api">API error occurred</string>
+    <string name="error_invalid_api_key">Invalid API key</string>
+    <string name="error_rate_limit">Too many requests, please wait</string>
+    <string name="error_server">Server error</string>
+    <string name="error_http">HTTP Error: %d</string>
+    <string name="error_no_internet">No internet connection</string>
+    <string name="error_no_response">No response received</string>
+    <string name="error_champion_detail">Failed to load champion details</string>
+    <string name="chat_error_occurred">Sorry, an error occurred: %s</string>
+</resources>

@@ -1,0 +1,232 @@
+<resources>
+    <string name="app_name">Summoner\'s Toolkit</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Ana</string>
+    <string name="nav_roster">Kadro</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_meta">Meta</string>
+    <string name="nav_favorites">Favori</string>
+
+    <!-- Common -->
+    <string name="error_title">Hata</string>
+    <string name="error_generic">Bir hata oluştu</string>
+    <string name="error_unknown">Bilinmeyen hata</string>
+    <string name="btn_retry">Tekrar Dene</string>
+    <string name="btn_close">Kapat</string>
+    <string name="btn_back">Geri</string>
+    <string name="loading">Yükleniyor…</string>
+    <string name="filter_all">Tümü</string>
+
+    <!-- Champion Tags -->
+    <string name="tag_fighter">Savaşçı</string>
+    <string name="tag_tank">Tank</string>
+    <string name="tag_mage">Büyücü</string>
+    <string name="tag_assassin">Suikastçı</string>
+    <string name="tag_marksman">Nişancı</string>
+    <string name="tag_support">Destek</string>
+
+    <!-- Champions Screen -->
+    <string name="search_champion">Şampiyon ara…</string>
+    <string name="no_champion_found">Şampiyon bulunamadı</string>
+    <string name="champions_load_error">Şampiyonlar yüklenemedi</string>
+
+    <!-- Champion Detail Screen -->
+    <string name="add_to_favorites">Favorilere Ekle</string>
+    <string name="remove_from_favorites">Favorilerden Çıkar</string>
+    <string name="tab_general">Genel</string>
+    <string name="tab_build">Build</string>
+    <string name="tab_counter">Counter</string>
+    <string name="tab_combo">Combo</string>
+    <string name="tab_synergy">Synergy</string>
+    <string name="tab_skins">Skinler</string>
+    <string name="section_lore">Hikaye</string>
+    <string name="section_abilities">Yetenekler</string>
+    <string name="section_stats">Şampiyon İstatistikleri</string>
+    <string name="section_detailed_stats">Detaylı İstatistikler</string>
+    <string name="stat_attack">Saldırı</string>
+    <string name="stat_defense">Savunma</string>
+    <string name="stat_magic">Büyü</string>
+    <string name="stat_difficulty">Zorluk</string>
+    <string name="stats_base_per_level">Temel değerler + (Level başına artış)</string>
+    <string name="section_combat">⚔️ Savaş</string>
+    <string name="stat_attack_damage">Saldırı Gücü</string>
+    <string name="stat_attack_speed">Saldırı Hızı</string>
+    <string name="stat_range">Menzil</string>
+    <string name="range_melee">Yakın</string>
+    <string name="range_ranged">Uzak</string>
+    <string name="stat_move_speed">Hareket Hızı</string>
+    <string name="section_health">❤️ Sağlık</string>
+    <string name="stat_hp">Can</string>
+    <string name="stat_hp_regen">Can Yenileme</string>
+    <string name="stat_mana">Mana</string>
+    <string name="stat_mana_regen">Mana Yenileme</string>
+    <string name="section_defense">🛡️ Savunma</string>
+    <string name="stat_armor">Zırh</string>
+    <string name="stat_magic_resist">Büyü Direnci</string>
+    <string name="section_level_18">📊 Level 18 İstatistikleri</string>
+    <string name="ability_cost">Maliyet: %s</string>
+    <string name="no_build_info">Bu şampiyon için build bilgisi henüz eklenmedi</string>
+    <string name="skill_order">Skill Sırası</string>
+    <string name="first_3_levels">İlk 3 Level: %s</string>
+    <string name="summoner_spells">Büyücü Büyüleri</string>
+    <string name="runes">Rünler</string>
+    <string name="primary_rune">Ana: %s</string>
+    <string name="secondary_rune">Yan: %s</string>
+    <string name="tips">İpuçları</string>
+    <string name="no_counter_info">Bu şampiyon için counter bilgisi henüz eklenmedi</string>
+    <string name="strong_matchups">Güçlü Olduğu Eşleşmeler</string>
+    <string name="weak_matchups">Zayıf Olduğu Eşleşmeler</string>
+    <string name="even_matchups">Dengeli Eşleşmeler</string>
+    <string name="no_combo_info">Bu şampiyon için combo bilgisi henüz eklenmedi</string>
+    <string name="no_synergy_info">Bu şampiyon için synergy bilgisi mevcut değil</string>
+    <string name="synergy_adc_support_only">Synergy bilgileri sadece ADC ve Support şampiyonları için gösterilir</string>
+    <string name="best_matchups">En İyi Eşleşmeler</string>
+    <string name="skins_available">%d Skin Mevcut</string>
+    <string name="tap_for_fullscreen">Tam ekran görüntülemek için tıklayın</string>
+    <string name="collection_summary">Koleksiyon Özeti</string>
+    <string name="total_value">Toplam Değer: </string>
+    <string name="free">Ücretsiz</string>
+    <string name="pinch_to_zoom">Yakınlaştırmak için iki parmakla sıkıştırın</string>
+
+    <!-- Skin Tiers -->
+    <string name="skin_tier_default">Klasik</string>
+    <string name="skin_tier_budget">Bütçe</string>
+    <string name="skin_tier_standard">Standart</string>
+    <string name="skin_tier_epic">Epik</string>
+    <string name="skin_tier_legendary">Efsanevi</string>
+    <string name="skin_tier_ultimate">Ultimate</string>
+    <string name="skin_tier_mythic">Mitik</string>
+
+    <!-- Favorites Screen -->
+    <string name="favorites_title">Favorilerim</string>
+    <string name="favorites_count">%d şampiyon</string>
+    <string name="no_favorites">Henüz favori şampiyon eklemediniz</string>
+    <string name="favorites_help">Şampiyon detay sayfasındaki kalp ikonuna tıklayarak favorilerinize ekleyin</string>
+    <string name="added_date">Eklenme: %s</string>
+
+    <!-- Items Screen -->
+    <string name="search_item">Eşya ara…</string>
+    <string name="no_item_found">Eşya bulunamadı</string>
+
+    <!-- Runes Screen -->
+    <string name="no_rune_found">Rün bulunamadı</string>
+    <string name="keystone_rune">Anahtar Rün</string>
+    <string name="detailed_description">Detaylı Açıklama</string>
+
+    <!-- Tier List Screen -->
+    <string name="tier_god">God Tier - Çok Güçlü</string>
+    <string name="tier_s">Çok İyi - Meta Pick</string>
+    <string name="tier_a">İyi - Güçlü Seçim</string>
+    <string name="tier_b">Ortalama</string>
+    <string name="tier_c">Zayıf</string>
+    <string name="tier_d">Çok Zayıf</string>
+
+    <!-- Bot Lane Screen -->
+    <string name="tab_adcs">ADC\'ler</string>
+    <string name="tab_supports">Support\'lar</string>
+    <string name="tab_best_duos">En İyi Duo\'lar</string>
+    <string name="bot_lane_title">Bot Lane Synergy</string>
+    <string name="bot_lane_subtitle">ADC ve Support uyumu</string>
+    <string name="adc_count">%d ADC</string>
+    <string name="support_count">%d Support</string>
+    <string name="top_winrate_duos">En Yüksek Win Rate Duo\'lar</string>
+    <string name="s_a_tier_matches">S-Tier ve A-Tier eşleşmeleri</string>
+    <string name="good_match">iyi eşleşme</string>
+    <string name="best_matches">En İyi Eşleşmeler:</string>
+
+    <!-- Lane Synergy Screen -->
+    <string name="lane_jungle_synergy">Lane-Jungle Synergy Rehberi</string>
+    <string name="no_result_found">Sonuç bulunamadı</string>
+
+    <!-- AI Chat Screen -->
+    <string name="chat_title">LoL Asistan</string>
+    <string name="chat_clear">Sohbeti Temizle</string>
+    <string name="chat_welcome">LoL Asistanına Hoş Geldin!</string>
+    <string name="chat_subtitle">Build, counter, strateji ve daha fazlası için soru sor</string>
+    <string name="chat_quick_start">Hızlı Başla</string>
+    <string name="chat_thinking">Düşünüyor…</string>
+    <string name="chat_placeholder">Bir soru sor…</string>
+    <string name="chat_send">Gönder</string>
+    <string name="chat_error">Üzgünüm, bir hata oluştu: %s</string>
+
+    <!-- Quick Prompts -->
+    <string name="prompt_build_title">Build Önerisi</string>
+    <string name="prompt_build">Bana şu an meta\'da en güçlü ADC şampiyonları ve onlar için en iyi build\'leri söyler misin?</string>
+    <string name="prompt_counter_title">Counter Taktik</string>
+    <string name="prompt_counter">Yasuo\'ya karşı hangi şampiyonlar iyi gelir ve nasıl oynamalıyım?</string>
+    <string name="prompt_rank_title">Rank Yükselme</string>
+    <string name="prompt_rank">Gold\'dan Platinum\'a çıkmak için en etkili stratejiler neler?</string>
+    <string name="prompt_jungle_title">Jungle Pathing</string>
+    <string name="prompt_jungle">Lee Sin için optimal jungle pathing ve gank zamanlamaları neler?</string>
+    <string name="prompt_comp_title">Takım Kompozisyonu</string>
+    <string name="prompt_comp">Engage takım kompozisyonu için hangi şampiyonları seçmeliyim?</string>
+    <string name="prompt_lane_title">Lane Kontrolü</string>
+    <string name="prompt_lane">Wave management ve freeze tekniklerini açıklar mısın?</string>
+
+    <!-- AI System Prompt -->
+    <string name="ai_system_prompt">Sen League of Legends oyunu için uzman bir asistansın. Türkçe konuşuyorsun.\n\n⚠️ ÖNEMLİ: Şu an 2026 yılındayız ve güncel yama 26.1.1\'dir (Sezon 2026). Tüm önerilerin bu yamaya göre olmalı.\n\n📊 GÜNCEL META (Patch 26.1.1):\n\n🏆 S+ Tier (En Güçlüler):\n- TOP: Ambessa (%52.8 WR)\n- JUNGLE: Viego (%53.1 WR)\n- MID: Mel (%54.2 WR)\n- ADC: Smolder (%52.5 WR)\n- SUPPORT: Renata Glasc (%52.8 WR)\n\n⭐ S Tier (Çok Güçlü):\n- TOP: K\'Sante, Aatrox\n- JUNGLE: Lee Sin, Kindred\n- MID: Yone, Aurora, Ahri\n- ADC: Jinx (%52.3 WR), Caitlyn (%52.1 WR)\n- SUPPORT: Thresh, Nautilus\n\n✅ A Tier (Güçlü):\n- TOP: Darius, Irelia, Jax\n- JUNGLE: Kayn, Graves, Hecarim\n- MID: Yasuo, Zed, Orianna\n- ADC: Jhin, Vayne, Ezreal\n- SUPPORT: Lux, Leona, Senna\n\n📉 Zayıf Şampiyonlar (Patch 26.1.1):\n- Ryze, Azir, Corki (Mid)\n- Aphelios, Kalista (ADC)\n\n🆕 2025-2026 Yeni Şampiyonlar: Mel, Ambessa, Aurora, Smolder\n\nYardımcı olduğun konular:\n- Build ve item seçimleri\n- Counter pick ve matchup\n- Strateji ve makro\n- Rün seçimleri\n- Lane yönetimi\n- Jungle pathing\n- Takım kompozisyonları\n- Rank yükselme\n\nCevapların kısa, öz ve 2026 metasına uygun olsun. Emoji kullanabilirsin.</string>
+
+    <!-- API Errors -->
+    <string name="error_api">API hatası oluştu</string>
+    <string name="error_invalid_api_key">API anahtarı geçersiz</string>
+    <string name="error_rate_limit">Çok fazla istek gönderildi. Lütfen biraz bekleyin.</string>
+    <string name="error_server">Sunucu hatası oluştu</string>
+    <string name="error_http">HTTP Hata: %d</string>
+    <string name="error_no_internet">İnternet bağlantısı yok. Lütfen bağlantınızı kontrol edin.</string>
+    <string name="error_no_response">Yanıt alınamadı</string>
+    <string name="error_champion_detail">Şampiyon detayları yüklenemedi</string>
+    <string name="chat_error_occurred">Üzgünüm, bir hata oluştu: %s</string>
+    <string name="error_timeout">Bağlantı zaman aşımına uğradı. Tekrar deneyin.</string>
+    <string name="error_auth">Oturum süresi doldu. Lütfen tekrar giriş yapın.</string>
+    <string name="error_not_found">İstenen içerik bulunamadı.</string>
+    <string name="error_ssl">Güvenlik sertifikası hatası. Bağlantı güvenli değil.</string>
+    <string name="error_cache">Önbellek hatası oluştu.</string>
+    <string name="error_parse">Veri işlenirken hata oluştu.</string>
+    <string name="error_retry">Bir hata oluştu. Tekrar deneniyor…</string>
+    <string name="error_retry_failed">Tüm denemeler başarısız oldu.</string>
+
+    <!-- Premium/Monetization -->
+    <string name="chat_limit_reached">Günlük mesaj limitiniz doldu. Premium\'a geçerek sınırsız mesaj hakkı kazanın!</string>
+    <string name="remaining_messages">Kalan mesaj: %d</string>
+    <string name="watch_ad_bonus">Reklam izle, +5 mesaj kazan</string>
+    <string name="upgrade_premium">Premium\'a Geç</string>
+
+    <!-- Billing -->
+    <string name="billing_purchase_failed">Satın alma başarısız</string>
+    <string name="billing_acknowledge_failed">Satın alma onaylanamadı</string>
+    <string name="billing_product_not_found">Ürün bulunamadı</string>
+    <string name="billing_pricing_not_found">Fiyatlandırma bilgisi bulunamadı</string>
+
+    <!-- Cache -->
+    <string name="cache_empty">Önbellekte veri bulunamadı</string>
+    <string name="cache_network_error">Ağ hatası</string>
+    <string name="cache_load_failed">Veri yüklenemedi</string>
+    <string name="cache_offline_empty">Çevrimdışı ve önbellekte veri yok</string>
+    <string name="cache_age_minutes">%d dk önce</string>
+    <string name="cache_age_hours">%d sa önce</string>
+    <string name="cache_age_days">%d gün önce</string>
+    <string name="cache_none">Yok</string>
+
+    <!-- Update -->
+    <string name="update_failed">Güncelleme başarısız</string>
+    <string name="update_checking">Güncelleme kontrol ediliyor…</string>
+
+    <!-- Champion Detail -->
+    <string name="section_skill_order">Skill Sırası</string>
+    <string name="section_summoner_spells">Büyücü Büyüleri</string>
+    <string name="section_runes">Rünler</string>
+    <string name="section_tips">İpuçları</string>
+    <string name="section_best_matchups">En İyi Eşleşmeler</string>
+    <string name="section_weak_matchups">Zayıf Eşleşmeler</string>
+    <string name="stat_attack_power">Saldırı Gücü</string>
+    <string name="stat_attack_speed_short">Saldırı Hızı</string>
+    <string name="type_melee">Yakın</string>
+    <string name="type_ranged">Uzak</string>
+    <string name="level_18_stats">Level 18 İstatistikleri</string>
+    <string name="level_18_attack">Saldırı</string>
+    <string name="level_18_armor">Zırh</string>
+    <string name="level_18_mr">Büyü D.</string>
+    <string name="skin_free">Ücretsiz</string>
+    <string name="skin_free_badge">✓ Ücretsiz</string>
+</resources>

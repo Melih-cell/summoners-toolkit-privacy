@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Mountain - Top+Jungle Icon -->
+    <path
+        android:fillColor="#8B5A2B"
+        android:pathData="M14,6L9.78,11.63L11.03,13.3L14,9.33L19,16H5L10,9L6.5,14L4,14L10,6L14,11L14,6Z"/>
+    <path
+        android:fillColor="#CD853F"
+        android:pathData="M2,20H22L17,12L12,18L9,14L2,20Z"/>
+</vector>

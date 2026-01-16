@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Crossed Swords - Champions Icon -->
+    <path
+        android:fillColor="#C89B3C"
+        android:pathData="M6.92,5L5,6.92L9.06,10.98L5,15.06L6.92,17L12,11.92L17.08,17L19,15.06L14.94,10.98L19,6.92L17.08,5L12,10.06L6.92,5Z"/>
+    <path
+        android:fillColor="#C89B3C"
+        android:pathData="M12,2L14,5H10L12,2Z"/>
+    <path
+        android:fillColor="#C89B3C"
+        android:pathData="M12,22L10,19H14L12,22Z"/>
+</vector>

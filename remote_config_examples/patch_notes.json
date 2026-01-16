@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "game_patch": "25.S1.2",
+  "patches": [
+    {
+      "version": "25.S1.2",
+      "title": "Yama 25.S1.2 Notlari",
+      "description": "Sezon 1'in ikinci yamasi! Yeni sampiyon Mel ile tanisin.",
+      "image_url": "https://images.contentstack.io/v3/assets/blt731acb42bb3d1659/blt5f9d979c6f36f19c/677aad4a3f77b4af6fcf79ca/012225_Patch_25S1_2_Notes_Banner.jpg",
+      "url": "https://www.leagueoflegends.com/tr-tr/news/game-updates/yama-25-s1-2-notlari/",
+      "release_date": "22 Ocak 2025",
+      "highlights": [
+        {
+          "type": "NEW_CHAMPION",
+          "champion_name": "Mel",
+          "champion_id": "Mel",
+          "description": "Mel oyuna eklendi - Orta koridor buyucusu"
+        },
+        {
+          "type": "BUFF",
+          "champion_name": "Aatrox",
+          "champion_id": "Aatrox",
+          "description": "Q hasari arttirildi"
+        },
+        {
+          "type": "NERF",
+          "champion_name": "Ambessa",
+          "champion_id": "Ambessa",
+          "description": "Temel istatistikler azaltildi"
+        },
+        {
+          "type": "SYSTEM",
+          "description": "Blackfire Torch ve Cosmic Drive guncellendi"
+        }
+      ]
+    },
+    {
+      "version": "25.S1.1",
+      "title": "Yama 25.S1.1 Notlari",
+      "description": "2025 Sezon 1 baslangic yamasi!",
+      "image_url": "https://images.contentstack.io/v3/assets/blt731acb42bb3d1659/blt8da6f6aa60a94f2c/67856a2fa9cae28efc7d64c7/010825_Patch_25S1_1_Notes_Banner.jpg",
+      "url": "https://www.leagueoflegends.com/tr-tr/news/game-updates/yama-25-s1-1-notlari/",
+      "release_date": "8 Ocak 2025",
+      "highlights": [
+        {
+          "type": "SYSTEM",
+          "description": "Sezon 2025 basladi!"
+        },
+        {
+          "type": "BUFF",
+          "champion_name": "Ahri",
+          "champion_id": "Ahri",
+          "description": "W ve R hasarlari arttirildi"
+        }
+      ]
+    }
+  ]
+}

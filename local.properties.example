@@ -1,0 +1,32 @@
+# This is an example file. Copy this to local.properties and fill in your values.
+# NEVER commit local.properties to version control!
+
+# Android SDK location (auto-filled by Android Studio)
+sdk.dir=C\:\\Users\\YourUsername\\AppData\\Local\\Android\\Sdk
+
+# ================================
+# API KEYS
+# ================================
+
+# GLM/Groq AI API Key (get from https://console.groq.com/)
+GLM_API_KEY=your_api_key_here
+
+# AdMob App ID (get from https://admob.google.com/)
+# Use test ID for development: ca-app-pub-3940256099942544~3347511713
+ADMOB_APP_ID=ca-app-pub-3940256099942544~3347511713
+
+# ================================
+# KEYSTORE (for release builds)
+# ================================
+
+# Path to your keystore file
+KEYSTORE_FILE=keystore/release.jks
+
+# Keystore password
+KEYSTORE_PASSWORD=your_keystore_password
+
+# Key alias
+KEY_ALIAS=your_key_alias
+
+# Key password
+KEY_PASSWORD=your_key_password

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer rune circle -->
+    <path
+        android:pathData="M54,54 m-28,0 a28,28 0 1,1 56,0 a28,28 0 1,1 -56,0"
+        android:strokeWidth="1.5"
+        android:strokeColor="#000000"
+        android:fillColor="#00000000"/>
+
+    <!-- Rune marks -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M54,24 L56,28 L54,26 L52,28 Z"/>
+    <path
+        android:fillColor="#000000"
+        android:pathData="M54,84 L56,80 L54,82 L52,80 Z"/>
+    <path
+        android:fillColor="#000000"
+        android:pathData="M24,54 L28,52 L26,54 L28,56 Z"/>
+    <path
+        android:fillColor="#000000"
+        android:pathData="M84,54 L80,52 L82,54 L80,56 Z"/>
+
+    <!-- LoL TEXT at top -->
+    <!-- Letter L (first) -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M38,31 L40.5,31 L40.5,37 L44,37 L44,39 L38,39 Z"/>
+    <!-- Letter o (middle) -->
+    <path
+        android:pathData="M52,35 m-4,0 a4,4 0 1,1 8,0 a4,4 0 1,1 -8,0"
+        android:strokeWidth="2"
+        android:strokeColor="#000000"
+        android:fillColor="#00000000"/>
+    <!-- Letter L (last) -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M64,31 L66.5,31 L66.5,37 L70,37 L70,39 L64,39 Z"/>
+
+    <!-- Left sword -->
+    <group
+        android:pivotX="54"
+        android:pivotY="58"
+        android:rotation="-45">
+        <path
+            android:fillColor="#000000"
+            android:pathData="M54,38 L56,40 L56,60 L54,63 L52,60 L52,40 Z"/>
+        <path
+            android:fillColor="#000000"
+            android:pathData="M49,60 L59,60 L57.5,63 L50.5,63 Z"/>
+        <path
+            android:fillColor="#000000"
+            android:pathData="M52.5,63 L55.5,63 L55.5,71 L52.5,71 Z"/>
+        <path
+            android:fillColor="#000000"
+            android:pathData="M54,71 m-2.5,0 a2.5,2.5 0 1,1 5,0 a2.5,2.5 0 1,1 -5,0"/>
+    </group>
+
+    <!-- Right sword -->
+    <group
+        android:pivotX="54"
+        android:pivotY="58"
+        android:rotation="45">
+        <path
+            android:fillColor="#000000"
+            android:pathData="M54,38 L56,40 L56,60 L54,63 L52,60 L52,40 Z"/>
+        <path
+            android:fillColor="#000000"
+            android:pathData="M49,60 L59,60 L57.5,63 L50.5,63 Z"/>
+        <path
+            android:fillColor="#000000"
+            android:pathData="M52.5,63 L55.5,63 L55.5,71 L52.5,71 Z"/>
+        <path
+            android:fillColor="#000000"
+            android:pathData="M54,71 m-2.5,0 a2.5,2.5 0 1,1 5,0 a2.5,2.5 0 1,1 -5,0"/>
+    </group>
+
+    <!-- Hextech crystal (hexagon) -->
+    <path
+        android:pathData="M54,50 L60,55 L60,61 L54,66 L48,61 L48,55 Z"
+        android:strokeWidth="1.2"
+        android:strokeColor="#000000"
+        android:fillColor="#000000"/>
+
+</vector>

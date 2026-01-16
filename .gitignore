@@ -1,0 +1,124 @@
+# Built application files
+*.apk
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+
+# Gradle files
+.gradle/
+build/
+/build
+/captures
+
+# Local configuration file (sdk path, etc)
+local.properties
+/local.properties
+
+# Android Studio
+*.iml
+.idea/
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.idea/caches/
+.idea/libraries/
+.idea/shelf/
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/.name
+.idea/compiler.xml
+.idea/copyright/profiles_settings.xml
+.idea/encodings.xml
+.idea/misc.xml
+.idea/modules.xml
+.idea/scopes/scope_settings.xml
+.idea/vcs.xml
+*.iws
+
+# Mac OS
+.DS_Store
+
+# Native
+.externalNativeBuild
+.cxx
+
+# ================================
+# SECURITY - SENSITIVE FILES
+# ================================
+
+# Keystore files (NEVER commit these!)
+*.jks
+*.keystore
+keystore/
+/keystore/
+
+# Google Services (contains API keys)
+google-services.json
+app/google-services.json
+
+# Firebase
+firebase-debug.log
+
+# Environment files
+.env
+.env.*
+*.env
+
+# ================================
+# TEMPORARY FILES
+# ================================
+
+# Claude Code temporary files
+.claude/
+tmpclaude-*
+
+# Node modules (if using any JS tools)
+node_modules/
+package-lock.json
+
+# Test outputs
+test-results/
+test-output/
+
+# Logs
+*.log
+
+# Crash reports
+crash-reports/
+
+# ================================
+# OTHER
+# ================================
+
+# Screenshots and generated images (optional - remove if you want to keep these)
+# *.png
+# *.jpg
+
+# Proguard
+proguard/
+
+# NDK
+obj/
+
+# IntelliJ
+*.ipr
+
+# Kotlin
+.kotlin/
+
+# Windows null device files (created by mistake)
+nul
+**/nul
