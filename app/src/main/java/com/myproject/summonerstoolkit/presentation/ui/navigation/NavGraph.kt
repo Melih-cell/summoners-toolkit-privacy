@@ -31,9 +31,13 @@ import com.myproject.summonerstoolkit.presentation.ui.screens.runes.RunesScreen
 import com.myproject.summonerstoolkit.presentation.ui.screens.synergy.LaneSynergyScreen
 import com.myproject.summonerstoolkit.presentation.ui.screens.synergy.SynergyType
 import com.myproject.summonerstoolkit.presentation.ui.screens.subscription.SubscriptionScreen
+import com.myproject.summonerstoolkit.presentation.ui.screens.subscription.SubscriptionManagementScreen
 import com.myproject.summonerstoolkit.presentation.ui.screens.tierlist.TierListScreen
 import com.myproject.summonerstoolkit.presentation.ui.screens.counter.CounterPickScreen
 import com.myproject.summonerstoolkit.presentation.ui.screens.statistics.StatisticsScreen
+import com.myproject.summonerstoolkit.presentation.ui.screens.notifications.NotificationPreferencesScreen
+import com.myproject.summonerstoolkit.presentation.ui.screens.achievements.AchievementsScreen
+import com.myproject.summonerstoolkit.presentation.ui.screens.probuilds.ProBuildsScreen
 import com.myproject.summonerstoolkit.presentation.viewmodel.DailyRewardViewModel
 
 @Composable
@@ -234,6 +238,34 @@ fun NavGraph(
         composable(Screen.Statistics.route) {
             StatisticsScreen(
                 onChampionClick = navigateToChampionDetail
+            )
+        }
+
+        composable(Screen.NotificationPreferences.route) {
+            NotificationPreferencesScreen(
+                onBack = { navController.popBackStack() }
+            )
+        }
+
+        composable(Screen.Achievements.route) {
+            AchievementsScreen(
+                onBack = { navController.popBackStack() }
+            )
+        }
+
+        composable(Screen.ProBuilds.route) {
+            ProBuildsScreen(
+                onBack = { navController.popBackStack() },
+                onUpgradeClicked = {
+                    navController.navigate(Screen.Subscription.route)
+                }
+            )
+        }
+
+        composable(Screen.SubscriptionManagement.route) {
+            SubscriptionManagementScreen(
+                onBack = { navController.popBackStack() },
+                onUpgrade = { navController.navigate(Screen.Subscription.route) }
             )
         }
     }

@@ -66,11 +66,37 @@ object Constants {
         const val PATCH_NOTES_URL = "${BASE_URL}patch_notes.json"
         const val TIER_LIST_URL = "${BASE_URL}tier_list.json"
         const val SYNERGY_URL = "${BASE_URL}synergy.json"
+        const val AI_CONFIG_URL = "${BASE_URL}ai_config.json"
+        const val PRO_BUILDS_URL = "${BASE_URL}pro_builds.json"
 
         // Config keys for local cache
         const val KEY_PATCH_NOTES = "patch_notes"
         const val KEY_TIER_LIST = "tier_list"
         const val KEY_SYNERGY = "synergy"
         const val KEY_CONFIG_INDEX = "config_index"
+        const val KEY_AI_CONFIG = "ai_config"
+        const val KEY_PRO_BUILDS = "pro_builds"
+    }
+
+    // Notification channels
+    object Notifications {
+        const val CHANNEL_DEFAULT = "summoners_default"
+        const val CHANNEL_PATCH_ALERTS = "summoners_patch"
+        const val CHANNEL_META_ALERTS = "summoners_meta"
+        const val CHANNEL_REWARDS = "summoners_rewards"
+
+        // FCM topic subscriptions
+        const val TOPIC_PATCH_NOTES = "patch_notes"
+        const val TOPIC_META_UPDATES = "meta_updates"
+        const val TOPIC_DAILY_REWARDS = "daily_rewards"
+        const val TOPIC_PROMOS = "promos"
+    }
+
+    // App Open Ads
+    object Ads {
+        const val APP_OPEN_AD_UNIT_ID = "ca-app-pub-7243391327243727/3419330589"
+        const val NATIVE_AD_UNIT_ID = "ca-app-pub-7243391327243727/4732412258"
+        // Show app open ad at most this often (ms)
+        const val APP_OPEN_COOLDOWN_MS = 4 * 60 * 60 * 1000L // 4 hours
     }
 }

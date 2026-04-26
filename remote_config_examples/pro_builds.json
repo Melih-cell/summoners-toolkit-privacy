@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "game_patch": "26.1",
+  "updated_at": "2026-04-26T18:00:00Z",
+  "builds": [
+    {
+      "champion_id": "Ambessa",
+      "champion_name": "Ambessa",
+      "role": "TOP",
+      "player": "Zeus",
+      "team": "T1",
+      "region": "LCK",
+      "result": "WIN",
+      "kda": "8/2/4",
+      "game_duration_min": 32,
+      "item_ids": ["3071", "3053", "3742", "3193", "3065", "3047"],
+      "starting_items": ["1054", "2003"],
+      "rune_keystone": "Conqueror",
+      "rune_primary": "Precision",
+      "rune_secondary": "Resolve",
+      "summoner_spells": ["Flash", "Teleport"],
+      "skill_order": "Q>E>W",
+      "match_url": "https://lol.fandom.com/",
+      "played_at": "2026-04-25"
+    },
+    {
+      "champion_id": "Viego",
+      "champion_name": "Viego",
+      "role": "JUNGLE",
+      "player": "Canyon",
+      "team": "GenG",
+      "region": "LCK",
+      "result": "WIN",
+      "kda": "10/3/12",
+      "game_duration_min": 28,
+      "item_ids": ["6692", "3071", "3142", "3814", "3047", "3026"],
+      "starting_items": ["1102", "2003"],
+      "rune_keystone": "Conqueror",
+      "rune_primary": "Precision",
+      "rune_secondary": "Domination",
+      "summoner_spells": ["Flash", "Smite"],
+      "skill_order": "Q>E>W",
+      "played_at": "2026-04-25"
+    }
+  ]
+}

@@ -15,7 +15,9 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import com.myproject.summonerstoolkit.presentation.ui.screens.MainScreen
+import com.myproject.summonerstoolkit.presentation.ui.screens.onboarding.OnboardingScreen
 import com.myproject.summonerstoolkit.presentation.ui.screens.splash.SplashScreen
+import com.myproject.summonerstoolkit.presentation.viewmodel.OnboardingViewModel
 import com.myproject.summonerstoolkit.presentation.viewmodel.ThemeViewModel
 import com.myproject.summonerstoolkit.ui.theme.SummonersToolkitTheme
 import com.myproject.summonerstoolkit.util.DeepLinkDestination
@@ -26,6 +28,7 @@ import dagger.hilt.android.AndroidEntryPoint
 class MainActivity : ComponentActivity() {
 
     private val themeViewModel: ThemeViewModel by viewModels()
+    private val onboardingViewModel: OnboardingViewModel by viewModels()
     private var pendingDeepLink: DeepLinkDestination? = null
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -37,19 +40,23 @@ class MainActivity : ComponentActivity() {
 
         setContent {
             val isDarkMode by themeViewModel.isDarkMode.collectAsState()
+            val onboardingCompleted by onboardingViewModel.isOnboardingCompleted.collectAsState()
             var showSplash by remember { mutableStateOf(true) }
 
             SummonersToolkitTheme(darkTheme = isDarkMode) {
                 Surface(modifier = Modifier.fillMaxSize()) {
-                    if (showSplash) {
-                        SplashScreen(
+                    when {
+                        showSplash -> SplashScreen(
                             onSplashFinished = { showSplash = false }
                         )
-                    } else {
-                        MainScreen(
+                        onboardingCompleted == false -> OnboardingScreen(
+                            onFinished = { /* state flips via flow → recompose */ }
+                        )
+                        onboardingCompleted == true -> MainScreen(
                             onToggleTheme = { themeViewModel.toggleTheme() },
                             initialDeepLink = pendingDeepLink?.also { pendingDeepLink = null }
                         )
+                        // null = still loading first emission; keep splash overlay implicitly
                     }
                 }
             }

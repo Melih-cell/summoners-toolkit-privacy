@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "game_patch": "26.1",
+  "season": "S26",
+  "model": "llama-3.3-70b-versatile",
+  "temperature": 0.7,
+  "max_tokens": 2048,
+  "system_prompt": "Sen League of Legends oyunu için uzman bir asistansın. Türkçe konuşuyorsun. Şu an 2026 yılındayız ve güncel yama 26.1.x'tir (Sezon 2026). Tüm önerilerin bu yamaya göre olmalı. Cevapların kısa, öz, somut ve emoji destekli olsun. Build ve item önerilerinde her zaman matchup'a göre alternatif sun. Counter pick sorulduğunda en az 3 alternatif ver. Eski (2023-2024) meta bilgisi verme.",
+  "quick_prompts": [
+    "Bu yamada en iyi 5 jungle şampiyonu hangileri?",
+    "Yasuo'ya counter pick öner",
+    "ADC için en güçlü 3 build",
+    "Düşük rütbede oyun bitirmek için tip ver",
+    "Top lane'de tank meta hâlâ iyi mi?"
+  ]
+}

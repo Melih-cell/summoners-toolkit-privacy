@@ -1,0 +1,34 @@
+# Baseline profile rules — these classes/methods are pre-compiled (AOT) on install,
+# which improves cold start by avoiding JIT.
+#
+# This is a starter set covering app launch, splash, onboarding, main screen,
+# home and the most-used composables. To generate a higher-fidelity profile,
+# run a Macrobenchmark in Android Studio and replace this file.
+
+HSPLcom/myproject/summonerstoolkit/SummonersToolkitApp;->onCreate()V
+HSPLcom/myproject/summonerstoolkit/MainActivity;->onCreate(Landroid/os/Bundle;)V
+HSPLcom/myproject/summonerstoolkit/MainActivity;-><init>()V
+HSPLcom/myproject/summonerstoolkit/presentation/ui/screens/splash/SplashScreenKt;->**(**)**
+HSPLcom/myproject/summonerstoolkit/presentation/ui/screens/MainScreenKt;->**(**)**
+HSPLcom/myproject/summonerstoolkit/presentation/ui/screens/home/HomeScreenKt;->**(**)**
+HSPLcom/myproject/summonerstoolkit/presentation/ui/screens/onboarding/OnboardingScreenKt;->**(**)**
+HSPLcom/myproject/summonerstoolkit/data/ads/AdManager;->**(**)**
+HSPLcom/myproject/summonerstoolkit/data/ads/AppOpenAdManager;->**(**)**
+HSPLcom/myproject/summonerstoolkit/ui/theme/SummonersToolkitThemeKt;->SummonersToolkitTheme**(**)**
+HSPLcom/myproject/summonerstoolkit/util/ImageLoaderConfig;->**(**)**
+
+# Compose runtime hot paths
+HSPLandroidx/compose/runtime/**->**(**)**
+HSPLandroidx/compose/material3/**->**(**)**
+HSPLandroidx/compose/foundation/**->**(**)**
+HSPLandroidx/compose/ui/**->**(**)**
+
+# Coil (image loading on first screens)
+HSPLcoil/ImageLoader**->**(**)**
+HSPLcoil/compose/AsyncImagePainter**->**(**)**
+
+# Hilt / Dagger
+HSPLdagger/hilt/android/internal/managers/**->**(**)**
+
+# DataStore
+HSPLandroidx/datastore/preferences/core/**->**(**)**

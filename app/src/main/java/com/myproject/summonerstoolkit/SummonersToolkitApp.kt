@@ -11,7 +11,9 @@ import com.google.firebase.crashlytics.ktx.crashlytics
 import com.google.firebase.ktx.Firebase
 import com.myproject.summonerstoolkit.analytics.AnalyticsManager
 import com.myproject.summonerstoolkit.data.ads.AdManager
+import com.myproject.summonerstoolkit.data.ads.AppOpenAdManager
 import com.myproject.summonerstoolkit.data.local.PremiumPreferences
+import com.myproject.summonerstoolkit.data.notifications.NotificationChannelInitializer
 import com.myproject.summonerstoolkit.data.worker.CacheSyncWorker
 import com.myproject.summonerstoolkit.util.ImageLoaderConfig
 import dagger.hilt.android.HiltAndroidApp
@@ -26,6 +28,9 @@ class SummonersToolkitApp : Application(), Configuration.Provider, ImageLoaderFa
     lateinit var adManager: AdManager
 
     @Inject
+    lateinit var appOpenAdManager: AppOpenAdManager
+
+    @Inject
     lateinit var premiumPreferences: PremiumPreferences
 
     @Inject
@@ -33,6 +38,9 @@ class SummonersToolkitApp : Application(), Configuration.Provider, ImageLoaderFa
 
     @Inject
     lateinit var workerFactory: HiltWorkerFactory
+
+    @Inject
+    lateinit var notificationChannelInitializer: NotificationChannelInitializer
 
     override val workManagerConfiguration: Configuration
         get() = Configuration.Builder()
@@ -48,6 +56,12 @@ class SummonersToolkitApp : Application(), Configuration.Provider, ImageLoaderFa
 
         // Initialize AdMob SDK
         adManager.initialize()
+
+        // Wire app open ads to process lifecycle
+        appOpenAdManager.attach(this)
+
+        // Create notification channels (FCM data messages need them on Android 8+)
+        notificationChannelInitializer.createChannels()
 
         // Set initial user properties
         setupAnalytics()
