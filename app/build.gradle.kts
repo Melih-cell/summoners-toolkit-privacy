@@ -142,12 +142,27 @@ dependencies {
     implementation(platform(libs.firebase.bom))
     implementation(libs.firebase.analytics)
     implementation(libs.firebase.crashlytics)
+    implementation(libs.firebase.messaging)
+    implementation(libs.firebase.config)
 
     // Security
     implementation(libs.security.crypto)
 
     // WorkManager
     implementation(libs.work.runtime)
+
+    // Splash screen API (system level splash, post-android 12)
+    implementation(libs.core.splashscreen)
+
+    // Lifecycle process (for App Open Ads)
+    implementation(libs.lifecycle.process)
+
+    // App startup performance
+    implementation(libs.profileinstaller)
+
+    // App widgets via Glance
+    implementation(libs.glance.appwidget)
+    implementation(libs.glance.material3)
 
     // Testing
     testImplementation(libs.junit)

@@ -22,7 +22,8 @@ import javax.inject.Named
 class ChatRepositoryImpl @Inject constructor(
     private val glmApi: GlmApi,
     @Named("GlmApiKey") private val apiKey: String,
-    private val stringProvider: StringProvider
+    private val stringProvider: StringProvider,
+    private val remoteConfigRepository: RemoteConfigRepository
 ) : ChatRepository {
 
     override fun sendMessage(
@@ -32,13 +33,14 @@ class ChatRepositoryImpl @Inject constructor(
         emit(Resource.Loading())
 
         try {
-            val messages = buildMessageList(userMessage, conversationHistory)
+            val aiConfig = runCatching { remoteConfigRepository.getAiConfig() }.getOrNull()
+            val messages = buildMessageList(userMessage, conversationHistory, aiConfig?.systemPrompt, aiConfig?.gamePatch, aiConfig?.season)
 
             val request = GlmChatRequest(
-                model = "llama-3.3-70b-versatile", // Groq Llama 3.3 70B
+                model = aiConfig?.model ?: "llama-3.3-70b-versatile",
                 messages = messages,
-                temperature = 0.7,
-                maxTokens = 2048
+                temperature = aiConfig?.temperature ?: 0.7,
+                maxTokens = aiConfig?.maxTokens ?: 2048
             )
 
             Log.d("ChatRepository", "Sending request to Groq API")
@@ -81,16 +83,21 @@ class ChatRepositoryImpl @Inject constructor(
 
     private fun buildMessageList(
         userMessage: String,
-        conversationHistory: List<ChatMessage>
+        conversationHistory: List<ChatMessage>,
+        remotePrompt: String? = null,
+        remotePatch: String? = null,
+        remoteSeason: String? = null
     ): List<GlmMessage> {
         val messages = mutableListOf<GlmMessage>()
 
         // Dynamic system prompt with current date and patch info
         val currentYear = LocalDate.now().year
-        val currentPatch = Constants.CURRENT_PATCH
-        val currentSeason = Constants.CURRENT_SEASON
+        val currentPatch = remotePatch ?: Constants.CURRENT_PATCH
+        val currentSeason = remoteSeason ?: Constants.CURRENT_SEASON
 
-        val basePrompt = stringProvider.getString(R.string.ai_system_prompt)
+        // Prefer remote prompt (hot-updatable) over hardcoded one
+        val basePrompt = remotePrompt?.takeIf { it.isNotBlank() }
+            ?: stringProvider.getString(R.string.ai_system_prompt)
         val dynamicContext = """
 
 📅 GÜNCEL BİLGİ:

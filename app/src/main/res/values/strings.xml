@@ -1,6 +1,87 @@
 <resources>
     <string name="app_name">Summoner\'s Toolkit</string>
 
+    <!-- Notifications -->
+    <string name="notification_channel_default">summoners_default</string>
+    <string name="notification_channel_default_name">Genel Bildirimler</string>
+    <string name="notification_channel_default_desc">Uygulama güncellemeleri ve genel bildirimler</string>
+    <string name="notification_channel_patch_name">Yama Notları</string>
+    <string name="notification_channel_patch_desc">Yeni yama yayınlandığında uyarı</string>
+    <string name="notification_channel_meta_name">Meta Değişiklikleri</string>
+    <string name="notification_channel_meta_desc">Tier list değişiklikleri ve meta uyarıları</string>
+    <string name="notification_channel_rewards_name">Günlük Ödüller</string>
+    <string name="notification_channel_rewards_desc">Günlük giriş ödülü hatırlatıcıları</string>
+
+    <!-- Widget -->
+    <string name="widget_label">Summoner\'s Toolkit</string>
+    <string name="widget_description">Günlük ödül durumu ve meta tier list özeti</string>
+    <string name="widget_loading">Yükleniyor…</string>
+    <string name="widget_daily_reward_title">Günlük Ödül</string>
+    <string name="widget_tier_list_title">Bugünün S+ Tier</string>
+    <string name="widget_open_app">Aç</string>
+    <string name="widget_claim_reward">Ödülü Al</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_skip">Atla</string>
+    <string name="onboarding_next">İleri</string>
+    <string name="onboarding_get_started">Başlayalım</string>
+    <string name="onboarding_page1_title">2026 Sezonuna Hoş Geldin!</string>
+    <string name="onboarding_page1_desc">Güncel meta, tier list, build ve rün önerileriyle her oyununda bir adım önde ol.</string>
+    <string name="onboarding_page2_title">AI Koçun Cebinde</string>
+    <string name="onboarding_page2_desc">Yapay zeka asistanına strateji, counter pick ve build hakkında dilediğin soruyu sor.</string>
+    <string name="onboarding_page3_title">Pro Builds &amp; Pro Oyuncular</string>
+    <string name="onboarding_page3_desc">Profesyonel oyuncuların gerçek maç buildlerini gör, kendi tarzına uyarla.</string>
+    <string name="onboarding_page4_title">Hiçbir Yamayı Kaçırma</string>
+    <string name="onboarding_page4_desc">Yama notları ve meta değişiklikleri için bildirim al — favori şampiyonun nerf yedi mi anında haber.</string>
+    <string name="onboarding_enable_notifications">Bildirimleri Aç</string>
+    <string name="onboarding_continue_without_notifications">Şimdi Değil</string>
+
+    <!-- Pro Builds -->
+    <string name="pro_builds_title">Pro Builds</string>
+    <string name="pro_builds_subtitle">Profesyonel oyuncu maçlarından canlı build verisi</string>
+    <string name="pro_builds_role_filter">Rol</string>
+    <string name="pro_builds_player">Oyuncu</string>
+    <string name="pro_builds_team">Takım</string>
+    <string name="pro_builds_match_result">Sonuç</string>
+    <string name="pro_builds_kda">KDA</string>
+    <string name="pro_builds_runes">Rünler</string>
+    <string name="pro_builds_items">İtemler</string>
+    <string name="pro_builds_loading">Pro buildler yükleniyor…</string>
+    <string name="pro_builds_empty">Pro build verisi bulunamadı.</string>
+    <string name="pro_builds_premium_locked">Pro buildler Premium üyelere özel</string>
+
+    <!-- Achievements -->
+    <string name="achievements_title">Başarımlar</string>
+    <string name="achievements_progress">%1$d / %2$d</string>
+    <string name="achievements_unlocked">Açıldı</string>
+    <string name="achievements_locked">Kilitli</string>
+
+    <!-- Subscription Management -->
+    <string name="sub_mgmt_title">Aboneliğim</string>
+    <string name="sub_mgmt_status">Durum</string>
+    <string name="sub_mgmt_active">Aktif</string>
+    <string name="sub_mgmt_inactive">Pasif</string>
+    <string name="sub_mgmt_plan">Plan</string>
+    <string name="sub_mgmt_renews">Yenilenme tarihi</string>
+    <string name="sub_mgmt_auto_renew">Otomatik yenileme</string>
+    <string name="sub_mgmt_manage">Google Play\'de Yönet</string>
+    <string name="sub_mgmt_restore">Satın Almaları Geri Yükle</string>
+    <string name="sub_mgmt_benefits">Premium Avantajları</string>
+    <string name="sub_mgmt_benefit_no_ads">Reklamsız deneyim</string>
+    <string name="sub_mgmt_benefit_unlimited_chat">Sınırsız AI chat</string>
+    <string name="sub_mgmt_benefit_pro_builds">Pro build verisine erişim</string>
+    <string name="sub_mgmt_benefit_early">Yeni özelliklere erken erişim</string>
+
+    <!-- Notification Preferences -->
+    <string name="notif_prefs_title">Bildirim Tercihleri</string>
+    <string name="notif_prefs_patch">Yama Notları</string>
+    <string name="notif_prefs_meta">Meta Değişiklikleri</string>
+    <string name="notif_prefs_rewards">Günlük Ödül Hatırlatıcısı</string>
+    <string name="notif_prefs_promos">Promosyon ve İndirimler</string>
+
+    <!-- Ad labels -->
+    <string name="ad_label_sponsored">Sponsorlu</string>
+
     <!-- Navigation -->
     <string name="nav_home">Ana</string>
     <string name="nav_roster">Kadro</string>

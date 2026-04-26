@@ -12,10 +12,78 @@ data class RemoteConfigIndexDto(
     val tierListVersion: Int,
     @SerializedName("synergy_version")
     val synergyVersion: Int,
+    @SerializedName("ai_config_version")
+    val aiConfigVersion: Int = 0,
+    @SerializedName("pro_builds_version")
+    val proBuildsVersion: Int = 0,
     @SerializedName("last_game_patch")
     val lastGamePatch: String,
     @SerializedName("min_app_version")
     val minAppVersion: Int = 1
+)
+
+/**
+ * AI assistant configuration that can be hot-updated without app release.
+ * Lets us update meta knowledge after each new patch.
+ */
+data class RemoteAiConfigDto(
+    val version: Int,
+    @SerializedName("game_patch")
+    val gamePatch: String,
+    val season: String,
+    @SerializedName("system_prompt")
+    val systemPrompt: String,
+    @SerializedName("quick_prompts")
+    val quickPrompts: List<String> = emptyList(),
+    val model: String? = null,
+    val temperature: Double? = null,
+    @SerializedName("max_tokens")
+    val maxTokens: Int? = null
+)
+
+/**
+ * Pro builds (live data from pro matches)
+ */
+data class RemoteProBuildsDto(
+    val version: Int,
+    @SerializedName("game_patch")
+    val gamePatch: String,
+    @SerializedName("updated_at")
+    val updatedAt: String,
+    val builds: List<RemoteProBuildDto>
+)
+
+data class RemoteProBuildDto(
+    @SerializedName("champion_id")
+    val championId: String,
+    @SerializedName("champion_name")
+    val championName: String,
+    val role: String,
+    val player: String,
+    val team: String,
+    val region: String,
+    val result: String,
+    val kda: String,
+    @SerializedName("game_duration_min")
+    val gameDurationMin: Int,
+    @SerializedName("item_ids")
+    val itemIds: List<String>,
+    @SerializedName("starting_items")
+    val startingItems: List<String> = emptyList(),
+    @SerializedName("rune_keystone")
+    val runeKeystone: String,
+    @SerializedName("rune_primary")
+    val runePrimary: String,
+    @SerializedName("rune_secondary")
+    val runeSecondary: String,
+    @SerializedName("summoner_spells")
+    val summonerSpells: List<String>,
+    @SerializedName("skill_order")
+    val skillOrder: String,
+    @SerializedName("match_url")
+    val matchUrl: String? = null,
+    @SerializedName("played_at")
+    val playedAt: String? = null
 )
 
 /**
